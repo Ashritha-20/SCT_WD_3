@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Quiz Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <h1>🧠 Advanced Quiz Game</h1>
+
+  <div id="quiz-card">
+
+    <div class="top-bar">
+      <div id="progress"></div>
+      <div id="timer">⏱️ 15</div>
+    </div>
+
+    <h2 id="question">Question</h2>
+
+    <div id="options"></div>
+
+    <button onclick="nextQuestion()">Next</button>
+
+  </div>
+
+  <div id="result-card" class="hidden">
+    <h2>🎉 Result</h2>
+    <p id="score"></p>
+    <p id="highScore"></p>
+    <button onclick="restartQuiz()">Restart</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
